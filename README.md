@@ -1,2 +1,3 @@
-# mini-booking-system-1wne
-Automated issue comment bot repository
+# Mini Booking System 1Wne
+
+Automated issue comment bot repository.
